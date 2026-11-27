@@ -1,5 +1,5 @@
 @echo off
-title SUBIR A GITHUB - portafolio-fullstack
+title SUBIR A GITHUB - ProyectoPortafolioFS2
 cd /d "%~dp0"
 
 where git >nul 2>nul || (
@@ -8,7 +8,7 @@ where git >nul 2>nul || (
   exit /b 1
 )
 
-set "REPO=https://github.com/Benjamin-Tapia/portafolio-fullstack.git"
+set "REPO=https://github.com/Benjamin-Tapia/ProyectoPortafolioFS2.git"
 
 if not exist .git (
   git init
